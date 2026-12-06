@@ -7,7 +7,7 @@ category: std
 docname: draft-vasters-json-structure-units-latest
 submissiontype: IETF  # also: "independent", "editorial", "IAB", or "IRTF"
 number:
-date: 2026-06-09
+date: 2026-12-06
 consensus: true
 v: 3
 area: Web and Internet Transport
@@ -223,6 +223,20 @@ Example:
 
 This section defines the keywords used to annotate numeric types with scientific
 unit information.
+
+For `unit`, `ucumUnit`, and `currency`, a numeric underlying type MAY be a
+union containing exactly one numeric primitive type and `null`, after resolving
+type references. The annotation applies to the numeric branch and has no effect
+on `null`. It MUST NOT be applied to a union with another non-null branch.
+`symbol` and `symbols` remain general display annotations.
+
+~~~json
+{
+  "type": ["double", "null"],
+  "ucumUnit": "Cel",
+  "symbol": "\u00b0C"
+}
+~~~
 
 ## The `unit` Keyword {#unit-keyword}
 
