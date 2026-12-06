@@ -4,8 +4,8 @@
 
 Building Blocks for HTTP APIs                                 C. Vasters
 Internet-Draft                                     Microsoft Corporation
-Intended status: Standards Track                             9 June 2026
-Expires: 11 December 2026
+Intended status: Standards Track                         6 December 2026
+Expires: 9 June 2027
 
 
        JSON Structure: Symbols, Scientific Units, and Currencies
@@ -52,7 +52,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 11 December 2026.
+   This Internet-Draft will expire on 9 June 2027.
 
 Copyright Notice
 
@@ -204,6 +204,19 @@ Table of Contents
 
    This section defines the keywords used to annotate numeric types with
    scientific unit information.
+
+   For unit, ucumUnit, and currency, a numeric underlying type MAY be a
+   union containing exactly one numeric primitive type and null, after
+   resolving type references.  The annotation applies to the numeric
+   branch and has no effect on null.  It MUST NOT be applied to a union
+   with another non-null branch. symbol and symbols remain general
+   display annotations.
+
+   {
+     "type": ["double", "null"],
+     "ucumUnit": "Cel",
+     "symbol": "\u00b0C"
+   }
 
 4.1.  The unit Keyword
 
@@ -468,14 +481,14 @@ Table of Contents
 5.2.  Enabling the Annotations
 
    These annotations can be enabled in a schema or meta-schema by adding
-   the JSONStructureUnits key to the $uses clause when referencing the
+   the JSONSchemaUnits key to the $uses clause when referencing the
    extended meta-schema:
 
    {
      "$schema": "https://json-structure.org/meta/extended/v0/#",
      "$id": "myschema",
      "$uses": [
-       "JSONStructureUnits"
+       "JSONSchemaUnits"
      ],
      "type": "object",
      "properties": {
