@@ -7,7 +7,7 @@ category: std
 docname: draft-vasters-json-structure-units-latest
 submissiontype: IETF  # also: "independent", "editorial", "IAB", or "IRTF"
 number:
-date: 2026-06-09
+date: 2026-12-06
 consensus: true
 v: 3
 area: Web and Internet Transport
@@ -422,7 +422,8 @@ meta-schema:
 ~~~ json
 {
   "$schema": "https://json-structure.org/meta/extended/v0/#",
-  "$id": "myschema",
+  "$id": "https://example.com/measurement",
+  "name": "Measurement",
   "$uses": [
     "JSONStructureUnits"
   ],
@@ -442,7 +443,8 @@ The annotations are enabled by default in the validation meta-schema:
 
 {
   "$schema": "https://json-structure.org/meta/validation/v0/#",
-  "$id": "myschema",
+  "$id": "https://example.com/measurement",
+  "name": "Measurement",
   "type": "object",
   "properties": {
     "name": {
