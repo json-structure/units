@@ -4,8 +4,8 @@
 
 Building Blocks for HTTP APIs                                 C. Vasters
 Internet-Draft                                     Microsoft Corporation
-Intended status: Standards Track                         6 December 2026
-Expires: 9 June 2027
+Intended status: Standards Track                         9 December 2026
+Expires: 12 June 2027
 
 
        JSON Structure: Symbols, Scientific Units, and Currencies
@@ -33,7 +33,6 @@ About This Document
    Status information for this document may be found at
    https://datatracker.ietf.org/doc/draft-vasters-json-structure-units/.
 
-
    Source for this draft and an issue tracker can be found at
    https://github.com/json-structure/units.
 
@@ -52,7 +51,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 9 June 2027.
+   This Internet-Draft will expire on 12 June 2027.
 
 Copyright Notice
 
@@ -87,9 +86,9 @@ Table of Contents
    6.  Security and Interoperability Considerations
    7.  IANA Considerations
    8.  Normative References
+   Changes from draft-vasters-json-structure-units-03
    Changes from draft-vasters-json-structure-units-01
    Changes from draft-vasters-json-structure-units-00
-   Acknowledgments
    Author's Address
 
 1.  Introduction
@@ -598,6 +597,15 @@ Table of Contents
               Units of Measure", 21 November 2017,
               <https://ucum.org/ucum>.
 
+Changes from draft-vasters-json-structure-units-03
+
+   *  Allowed unit, ucumUnit, and currency on a union of one numeric
+      primitive type and null; the annotation applies only to the
+      numeric branch.
+
+   *  Corrected the $uses feature name to JSONStructureUnits and
+      completed the enabling examples.
+
 Changes from draft-vasters-json-structure-units-01
 
    *  Updated obsolete RFC 4646 reference to RFC 5646 (BCP 47).
@@ -615,10 +623,6 @@ Changes from draft-vasters-json-structure-units-01
 Changes from draft-vasters-json-structure-units-00
 
    *  Fixed typo in document abbreviation.
-
-Acknowledgments
-
-   TODO acknowledge.
 
 Author's Address
 
