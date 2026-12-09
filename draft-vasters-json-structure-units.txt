@@ -4,8 +4,8 @@
 
 Building Blocks for HTTP APIs                                 C. Vasters
 Internet-Draft                                     Microsoft Corporation
-Intended status: Standards Track                             9 June 2026
-Expires: 11 December 2026
+Intended status: Standards Track                         6 December 2026
+Expires: 9 June 2027
 
 
        JSON Structure: Symbols, Scientific Units, and Currencies
@@ -52,7 +52,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 11 December 2026.
+   This Internet-Draft will expire on 9 June 2027.
 
 Copyright Notice
 
@@ -468,14 +468,15 @@ Table of Contents
 5.2.  Enabling the Annotations
 
    These annotations can be enabled in a schema or meta-schema by adding
-   the JSONSchemaUnits key to the $uses clause when referencing the
+   the JSONStructureUnits key to the $uses clause when referencing the
    extended meta-schema:
 
    {
      "$schema": "https://json-structure.org/meta/extended/v0/#",
-     "$id": "myschema",
+     "$id": "https://example.com/measurement",
+     "name": "Measurement",
      "$uses": [
-       "JSONSchemaUnits"
+       "JSONStructureUnits"
      ],
      "type": "object",
      "properties": {
@@ -490,7 +491,8 @@ Table of Contents
 
    {
      "$schema": "https://json-structure.org/meta/validation/v0/#",
-     "$id": "myschema",
+     "$id": "https://example.com/measurement",
+     "name": "Measurement",
      "type": "object",
      "properties": {
        "name": {
@@ -515,12 +517,6 @@ Table of Contents
 
 8.  Normative References
 
-   [IEC_80000-13_2025]
-              International Electrotechnical Commission, "Quantities and
-              units – Part 13: Information science", IEC Standards IEC
-              80000-13:2025, 2025,
-              <https://webstore.iec.ch/publication/IEC80000-13-2025>.
-
    [IEC_80000-1_2025]
               International Electrotechnical Commission, "Quantities and
               units – Part 1: General", IEC Standards IEC 80000-1:2025,
@@ -538,6 +534,12 @@ Table of Contents
               units – Part 4: Electricity and magnetism", IEC
               Standards IEC 80000-4:2025, 2025,
               <https://webstore.iec.ch/publication/IEC80000-4-2025>.
+
+   [IEC_80000-13_2025]
+              International Electrotechnical Commission, "Quantities and
+              units – Part 13: Information science", IEC Standards IEC
+              80000-13:2025, 2025,
+              <https://webstore.iec.ch/publication/IEC80000-13-2025>.
 
    [IEEE_260.1_2024]
               Institute of Electrical and Electronics Engineers, "IEEE
