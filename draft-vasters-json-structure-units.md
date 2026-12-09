@@ -224,6 +224,20 @@ Example:
 This section defines the keywords used to annotate numeric types with scientific
 unit information.
 
+For `unit`, `ucumUnit`, and `currency`, a numeric underlying type MAY be a
+union containing exactly one numeric primitive type and `null`, after resolving
+type references. The annotation applies to the numeric branch and has no effect
+on `null`. It MUST NOT be applied to a union with another non-null branch.
+`symbol` and `symbols` remain general display annotations.
+
+~~~json
+{
+  "type": ["double", "null"],
+  "ucumUnit": "Cel",
+  "symbol": "\u00b0C"
+}
+~~~
+
 ## The `unit` Keyword {#unit-keyword}
 
 The `unit` keyword provides a mechanism for annotating a numeric schema (or a
