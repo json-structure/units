@@ -33,7 +33,6 @@ About This Document
    Status information for this document may be found at
    https://datatracker.ietf.org/doc/draft-vasters-json-structure-units/.
 
-
    Source for this draft and an issue tracker can be found at
    https://github.com/json-structure/units.
 
@@ -90,7 +89,6 @@ Table of Contents
    Changes from draft-vasters-json-structure-units-03
    Changes from draft-vasters-json-structure-units-01
    Changes from draft-vasters-json-structure-units-00
-   Acknowledgments
    Author's Address
 
 1.  Introduction
@@ -625,10 +623,6 @@ Changes from draft-vasters-json-structure-units-01
 Changes from draft-vasters-json-structure-units-00
 
    *  Fixed typo in document abbreviation.
-
-Acknowledgments
-
-   TODO acknowledge.
 
 Author's Address
 
