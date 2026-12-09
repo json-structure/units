@@ -14,10 +14,6 @@ area: Web and Internet Transport
 workgroup: Building Blocks for HTTP APIs
 keyword: Internet-Draft
 venue:
-  group: TBD
-  type: Working Group
-  mail: TBD
-  arch: TBD
   github: "json-structure/units"
   latest: "https://json-structure.github.io/units/draft-vasters-json-structure-units.html"
 
@@ -506,8 +502,3 @@ This document has no IANA actions.
 {:numbered="false"}
 
 - Fixed typo in document abbreviation.
-
-# Acknowledgments
-{:numbered="false"}
-
-TODO acknowledge.
